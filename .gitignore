@@ -1,0 +1,14 @@
+# Исключаем данные PostgreSQL
+postgres-data/
+
+# Кэш и временные файлы
+__pycache__/
+*.pyc
+
+# Среда и зависимости
+venv/
+.env
+
+# IDE и служебные файлы
+.vscode/
+.idea/
